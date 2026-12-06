@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">EverFresh</string>
+    <string name="main_title">Scheduled reboot</string>
+    <string name="status_disabled">Scheduling is disabled.</string>
+    <string name="status_enabled_format">Scheduling is active: reboot every %1$s.</string>
+    <string name="interval_label">Interval</string>
+    <string name="interval_hint">Value</string>
+    <string name="enable_schedule">Enable automatic reboot</string>
+    <string name="save_schedule">Save schedule</string>
+    <string name="reboot_now">Reboot now</string>
+    <string name="enable_device_admin">Enable Device Admin</string>
+    <string name="admin_status_format">Device Admin active: %1$s\nDevice owner: %2$s</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="admin_explanation">EverFresh needs Device Admin permission to request a device reboot. The actual reboot only works when the app is set as Device Owner.</string>
+    <string name="admin_required">Enable Device Admin first.</string>
+    <string name="admin_already_active">Device Admin is already active.</string>
+    <string name="admin_enabled_toast">Device Admin enabled.</string>
+    <string name="admin_disabled_toast">Device Admin disabled.</string>
+    <string name="error_interval_required">Enter an interval.</string>
+    <string name="error_interval_invalid">Invalid interval.</string>
+    <string name="error_interval_min_15">The minimum interval is 15 minutes (Android exact-alarm limitation).</string>
+    <string name="schedule_saved">Schedule saved.</string>
+    <string name="schedule_disabled">Schedule disabled.</string>
+    <string name="reboot_requires_owner">Reboot failed: the app must be set as Device Owner (managed/provisioned device).</string>
+    <string name="reboot_failed">Reboot failed.</string>
+    <string name="notes">Important notes:\n• On regular (non-rooted) Android devices, an app cannot reboot the phone for security reasons.\n• This app can trigger a reboot only when it is the Device Owner (for example, a managed/provisioned device) and Device Admin is active.\n• For testing on a provisioned device: adb shell dpm set-device-owner com.example.everfresh/.AdminReceiver\n• The schedule is re-armed after reboot.</string>
+    <string name="one_hour">1 hour</string>
+    <string name="n_hours">%1$d hours</string>
+    <string name="one_minute">1 minute</string>
+    <string name="n_minutes">%1$d minutes</string>
+
+    <string-array name="interval_units">
+        <item>minutes</item>
+        <item>hours</item>
+    </string-array>
+</resources>
